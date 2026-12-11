@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 407 100" width="407" height="100" role="img">
+<title>Kerbfolio</title>
+<rect width="407" height="100" rx="8" fill="#fff4d9"/>
+<g font-family="Arial, sans-serif">
+<svg width="68" height="68" x="16" y="16" viewBox="0 0 64 64"><path fill="#ffbf36" d="M32 0 64 32 32 64 0 32Z"/><path fill="none" stroke="#132c3e" stroke-width="7" d="M23 47V33Q23 24 14 24M41 47V33Q41 24 50 24"/><path stroke="#132c3e" stroke-width="3" stroke-dasharray="6 4" d="M32 48V13"/></svg><text x="99" y="68" font-size="52" font-weight="700" fill="#132c3e">Kerbfolio</text>
+
+</g>
+</svg>

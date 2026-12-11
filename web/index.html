@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kerbfolio · Recorded road injuries</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <img src="mark.svg" alt="" width="42" />Kerbfolio
+        <small>GB &nbsp;/&nbsp; STATS19 &nbsp; 2023–25</small>
+      </div>
+    </header>
+    <main>
+      <p class="kicker">Great Britain &nbsp; / &nbsp; Severity study</p>
+      <h1>Road casualty profile</h1>
+      <p>
+        Explore the share killed or seriously injured (KSI) among
+        police-recorded casualties. This cannot estimate the chance of a crash
+        or guide emergency decisions.
+      </p>
+      <section id="sheet" hidden>
+        <h2>Road conditions</h2>
+        <form id="filters"></form>
+        <div class="spread">
+          <section class="reading" aria-live="polite">
+            <h2>Estimated KSI share</h2>
+            <strong id="score"></strong>
+            <p id="support"></p>
+            <p id="warning"></p>
+          </section>
+          <section class="chart">
+            <h2>Posted speed limit</h2>
+            <p>Compare model estimates with the other inputs fixed.</p>
+            <div id="profile"></div>
+            <p>
+              Select a row to inspect it. † Fewer than 50 training matches. Full
+              scale, 0–100%. Differences are associations. The limit does not
+              measure travel speed.
+            </p>
+          </section>
+        </div>
+        <button id="reset">Reset conditions</button>
+        <h2 class="line">Recorded outcomes</h2>
+        <p>
+          All eligible records across Great Britain, independent of the selected
+          conditions. Recording practices vary across forces and years.
+        </p>
+        <div id="years"></div>
+        <details>
+          <summary>Model checks &amp; 2025 errors</summary>
+          <div id="metrics"></div>
+        </details>
+      </section>
+      <p role="status" id="status">Loading the local model…</p>
+      <noscript>Enable JavaScript to explore the study.</noscript>
+      <footer>
+        Contains public sector information licensed under the
+        <a
+          href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+          >Open Government Licence v3.0</a
+        >. Department for Transport, STATS19. Unadjusted injury severity.
+      </footer>
+    </main>
+  </body>
+</html>

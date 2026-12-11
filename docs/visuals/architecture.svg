@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 528" width="480" height="528" role="img">
+<title>Building the score table</title>
+<rect width="480" height="528" rx="8" fill="#fff4d9"/>
+<g font-family="Arial, sans-serif">
+<text x="20" y="39" font-size="25" font-weight="700" fill="#132c3e">Building the score table</text>
+<g transform="translate(0,58)">
+<rect x="18" width="444" height="74" rx="4" fill="white" stroke="#132c3e"/>
+<text x="30" y="30" font-size="18" font-weight="700" fill="#a63d0a">01</text>
+<text x="69" y="30" font-size="21" font-weight="700" fill="#132c3e">DfT · six pinned CSVs</text>
+<text x="30" y="58" font-size="18" font-weight="400" fill="#23343a">Check digests and join by collision index</text>
+<path d="M42 74v17m-6-6 6 6 6-6" fill="none" stroke="#a63d0a" stroke-width="3"/>
+</g>
+<g transform="translate(0,152)">
+<rect x="18" width="444" height="74" rx="4" fill="white" stroke="#132c3e"/>
+<text x="30" y="30" font-size="18" font-weight="700" fill="#a63d0a">02</text>
+<text x="69" y="30" font-size="21" font-weight="700" fill="#132c3e">Python · year boundaries</text>
+<text x="30" y="58" font-size="18" font-weight="400" fill="#23343a">Fit 2023, validate 2024, evaluate 2025</text>
+<path d="M42 74v17m-6-6 6 6 6-6" fill="none" stroke="#a63d0a" stroke-width="3"/>
+</g>
+<g transform="translate(0,246)">
+<rect x="18" width="444" height="74" rx="4" fill="white" stroke="#132c3e"/>
+<text x="30" y="30" font-size="18" font-weight="700" fill="#a63d0a">03</text>
+<text x="69" y="30" font-size="21" font-weight="700" fill="#132c3e">Scikit-learn · selected pipeline</text>
+<text x="30" y="58" font-size="18" font-weight="400" fill="#23343a">Score all 900 combinations of five inputs</text>
+<path d="M42 74v17m-6-6 6 6 6-6" fill="none" stroke="#a63d0a" stroke-width="3"/>
+</g>
+<g transform="translate(0,340)">
+<rect x="18" width="444" height="74" rx="4" fill="white" stroke="#132c3e"/>
+<text x="30" y="30" font-size="18" font-weight="700" fill="#a63d0a">04</text>
+<text x="69" y="30" font-size="21" font-weight="700" fill="#132c3e">Static distribution</text>
+<text x="30" y="58" font-size="18" font-weight="400" fill="#23343a">Publish scores, counts and metrics as JSON</text>
+<path d="M42 74v17m-6-6 6 6 6-6" fill="none" stroke="#a63d0a" stroke-width="3"/>
+</g>
+<g transform="translate(0,434)">
+<rect x="18" width="444" height="74" rx="4" fill="white" stroke="#132c3e"/>
+<text x="30" y="30" font-size="18" font-weight="700" fill="#a63d0a">05</text>
+<text x="69" y="30" font-size="21" font-weight="700" fill="#132c3e">Browser · local lookup</text>
+<text x="30" y="58" font-size="18" font-weight="400" fill="#23343a">Render the selected profile and comparisons</text>
+</g>
+
+</g>
+</svg>

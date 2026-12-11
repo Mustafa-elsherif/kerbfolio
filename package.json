@@ -1,0 +1,18 @@
+{
+  "name": "kerbfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "prettier --check web/*.js web/*.html web/*.css qa package.json",
+    "test": "node --test qa/*.test.js",
+    "build": "node qa/build.js",
+    "serve": "node qa/serve.js",
+    "browser": "node qa/browser.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.0",
+    "prettier": "3.10.2"
+  }
+}
