@@ -1,4 +1,6 @@
-# Models
+# CET341 research model
+
+This directory preserves the original academic experiment. Kerbfolio uses the independently evaluated [browser scores](../web/model.json). The two experiments have different inputs and data partitions.
 
 | File | What it is |
 |---|---|
@@ -8,10 +10,7 @@
 ## Why the preprocessing is inside the artefact
 
 The saved object contains the fitted imputers, the scaler and the one-hot
-encoder, not just the trained estimator. So the dashboard loads one thing that
-already knows how to transform an input row, and **there is no way for it to
-preprocess differently from how the training data was preprocessed** - it does
-not hold its own copy of that logic.
+encoder alongside the estimator. This keeps the study's learned transformations together during inference.
 
 It also means every learned quantity in the file - each imputer's fill value,
 the scaler's mean and standard deviation, the encoder's category lists - was

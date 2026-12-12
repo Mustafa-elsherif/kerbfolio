@@ -2,6 +2,8 @@
 
 # Kerbfolio
 
+[Explore the live study](https://mustafa-elsherif.github.io/kerbfolio/) · [Download releases](https://github.com/Mustafa-elsherif/kerbfolio/releases)
+
 **How often was a recorded injury serious or fatal?** Explore British road casualty data by road user, age band, urban or rural setting, lighting and posted speed limit.
 
 ![Kerbfolio comparing six limits for a car occupant in an urban daylight scenario](assets/1440.png)

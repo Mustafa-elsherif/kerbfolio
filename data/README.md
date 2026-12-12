@@ -51,7 +51,7 @@ filenames, drop them in this folder, and run
 
 | File | What it is |
 |---|---|
-| `analysis_clean.parquet` | 389,132 x 93. Sentinels converted to real `NaN`, dates parsed, impossible values removed, the KSI target derived, and engineered features added. This is what the notebooks, dashboard and model consume. |
+| `analysis_clean.parquet` | 389,132 x 93. Sentinels converted to real `NaN`, dates parsed, impossible values removed, the KSI target derived, and engineered features added for the historical notebooks and model. |
 
 **Missing values are deliberately still missing here.** Imputation happens
 inside the fitted scikit-learn pipeline, on the training split only, so that no
